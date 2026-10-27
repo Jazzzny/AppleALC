@@ -156,6 +156,30 @@
 				<key>Path</key>
 				<string>layout13.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Jazzzny - Realtek ALC885 - MacBookAir1,1</string>
+				<key>Id</key>
+				<integer>52</integer>
+				<key>Path</key>
+				<string>layout52.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Jazzzny - Realtek ALC885 - iMac6,1</string>
+				<key>Id</key>
+				<integer>16</integer>
+				<key>Path</key>
+				<string>layout16.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Jazzzny - Realtek ALC885 - MacBook3,1/MacBook4,1</string>
+				<key>Id</key>
+				<integer>54</integer>
+				<key>Path</key>
+				<string>layout54.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -309,14 +333,6 @@
 				<key>Id</key>
 				<integer>52</integer>
 				<key>Path</key>
-				<string>layout52.xml.zlib</string>
-			</dict>
-            <dict>
-				<key>Comment</key>
-				<string>Jazzzny - Realtek ALC885 - MacBookAir1,1</string>
-				<key>Id</key>
-				<integer>52</integer>
-				<key>Path</key>
 				<string>PlatformsAppleLion.xml.zlib</string>
 			</dict>
 			<dict>
@@ -325,25 +341,9 @@
 				<key>Id</key>
 				<integer>16</integer>
 				<key>Path</key>
-				<string>layout16.xml.zlib</string>
-			</dict>
-            <dict>
-				<key>Comment</key>
-				<string>Jazzzny - Realtek ALC885 - iMac6,1</string>
-				<key>Id</key>
-				<integer>16</integer>
-				<key>Path</key>
 				<string>PlatformsAppleLion.xml.zlib</string>
 			</dict>
 			<dict>
-				<key>Comment</key>
-				<string>Jazzzny - Realtek ALC885 - MacBook3,1/MacBook4,1</string>
-				<key>Id</key>
-				<integer>54</integer>
-				<key>Path</key>
-				<string>layout54.xml.zlib</string>
-			</dict>
-            <dict>
 				<key>Comment</key>
 				<string>Jazzzny - Realtek ALC885 - MacBook3,1/MacBook4,1</string>
 				<key>Id</key>
